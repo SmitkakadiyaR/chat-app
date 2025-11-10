@@ -22,7 +22,7 @@ app.use(cookieParser());
 app.use(
     cors({origin: [
         "http://localhost:5173",            
-        "https://echo-hub-chat-app.vercel.app/login",       
+        "https://chat-app-w3om.onrender.com",       
         ],
     credentials: true,
     })
